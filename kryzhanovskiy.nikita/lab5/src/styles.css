@@ -1,0 +1,329 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  color: #e2e8f0;
+  background: radial-gradient(
+    circle at top,
+    #1e293b 0%,
+    #0f172a 45%,
+    #020617 100%
+  );
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  display: grid;
+  min-height: 100vh;
+  padding: 32px 16px;
+  place-items: center;
+}
+
+.timer-card {
+  width: min(100%, 460px);
+  padding: 32px;
+  text-align: center;
+  background: linear-gradient(
+    160deg,
+    rgb(30 41 59 / 0.95),
+    rgb(15 23 42 / 0.98)
+  );
+  border: 1px solid rgb(148 163 184 / 0.25);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgb(2 6 23 / 0.55);
+}
+
+.timer-title {
+  margin: 0 0 8px;
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  letter-spacing: 0.02em;
+}
+
+.timer-subtitle {
+  margin: 0 0 24px;
+  line-height: 1.5;
+  color: #94a3b8;
+}
+
+.timer-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.timer-field {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+}
+
+.timer-field-label {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.timer-input-row {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 42px;
+  align-items: stretch;
+  overflow: hidden;
+  background: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.timer-input-row:hover {
+  border-color: #64748b;
+}
+
+.timer-input-row:focus-within {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 4px rgb(56 189 248 / 0.15);
+}
+
+.timer-input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 8px;
+  font-weight: 600;
+  text-align: center;
+  color: #e2e8f0;
+  background: transparent;
+  border: none;
+  outline: none;
+  appearance: textfield;
+}
+
+.timer-input::-webkit-inner-spin-button,
+.timer-input::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.timer-stepper {
+  display: grid;
+  font-size: 1.25rem;
+  color: #7dd3fc;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  transition: background-color 0.15s ease;
+  place-items: center;
+}
+
+.timer-stepper:first-child {
+  border-right: 1px solid rgb(71 85 105 / 0.7);
+}
+
+.timer-stepper:last-child {
+  border-left: 1px solid rgb(71 85 105 / 0.7);
+}
+
+.timer-stepper:hover {
+  background: rgb(56 189 248 / 0.12);
+}
+
+.timer-stepper:active {
+  background: rgb(56 189 248 / 0.2);
+}
+
+.timer-stepper:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: -2px;
+}
+
+.timer-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.timer-button {
+  padding: 12px 20px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+  border: none;
+  border-radius: 12px;
+  transition:
+    filter 0.15s ease,
+    transform 0.15s ease;
+}
+
+.timer-button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.timer-button:active {
+  transform: translateY(0);
+}
+
+.timer-button:focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: 2px;
+}
+
+.timer-button-ghost {
+  color: #cbd5e1;
+  background: transparent;
+  border: 1px solid #475569;
+}
+
+.timer-button-ghost:hover {
+  background: rgb(148 163 184 / 0.12);
+}
+
+.timer-error {
+  margin: 12px 0 0;
+  color: #f87171;
+}
+
+.timer-display {
+  margin: 28px 0 8px;
+  padding: 18px 12px;
+  font-size: clamp(3rem, 12vw, 4.5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  color: #f8fafc;
+  text-shadow: 0 0 24px rgb(56 189 248 / 0.35);
+  background: rgb(2 6 23 / 0.65);
+  border-radius: 18px;
+  transition: color 0.2s ease;
+}
+
+.timer-display-running {
+  color: #7dd3fc;
+  animation: timer-pulse 1s ease-in-out infinite alternate;
+}
+
+.timer-status {
+  min-height: 1.5em;
+  margin: 0;
+  color: #94a3b8;
+}
+
+.timer-status-done {
+  font-weight: 600;
+  color: #4ade80;
+}
+
+.timer-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  padding: 16px;
+  background: rgb(2 6 23 / 0.78);
+  backdrop-filter: blur(6px);
+  animation: timer-fade-in 0.18s ease-out;
+  place-items: center;
+}
+
+.timer-modal {
+  width: min(100%, 340px);
+  padding: 28px 24px;
+  text-align: center;
+  background: linear-gradient(
+    160deg,
+    rgb(30 41 59 / 0.98),
+    rgb(15 23 42 / 0.99)
+  );
+  border: 1px solid rgb(148 163 184 / 0.3);
+  border-radius: 20px;
+  box-shadow: 0 24px 70px rgb(2 6 23 / 0.7);
+  animation: timer-pop-in 0.22s ease-out;
+}
+
+.timer-modal-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  font-size: 1.5rem;
+  color: #4ade80;
+  background: rgb(74 222 128 / 0.12);
+  border: 1px solid rgb(74 222 128 / 0.35);
+  border-radius: 50%;
+  place-items: center;
+}
+
+.timer-modal-title {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+}
+
+.timer-modal-text {
+  margin: 0 0 20px;
+  color: #94a3b8;
+}
+
+.timer-modal-button {
+  width: 100%;
+}
+
+@keyframes timer-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes timer-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes timer-pulse {
+  from {
+    opacity: 0.85;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (width <= 480px) {
+  .timer-card {
+    padding: 24px 18px;
+  }
+
+  .timer-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .timer-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
