@@ -3,7 +3,7 @@
   color: #25231f;
   background: #f8f6f1;
   font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  text-rendering: optimizelegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -22,7 +22,7 @@ button {
   font: inherit;
 }
 
-#root {
+body > div {
   min-height: 100vh;
 }
 

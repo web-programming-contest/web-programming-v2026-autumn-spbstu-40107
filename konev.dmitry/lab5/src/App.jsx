@@ -1,6 +1,5 @@
-
-import { useState } from 'react'
-import './App.css'
+import {useState} from 'react';
+import './App.css';
 
 const books = [
   {
@@ -36,23 +35,21 @@ const books = [
     cover: 'prince',
     caption: 'Книга, которая понятна каждому поколению',
   },
-]
+];
 
 function App() {
-  const [currentSlide, setCurrentSlide] = useState(0)
+  const [currentSlide, setCurrentSlide] = useState(0);
 
-  const currentBook = books[currentSlide]
-  const totalSlides = books.length
+  const currentBook = books[currentSlide];
+  const totalSlides = books.length;
 
   const nextSlide = () => {
-    setCurrentSlide((current) => (current + 1) % totalSlides)
-  }
+    setCurrentSlide((current) => (current + 1) % totalSlides);
+  };
 
   const previousSlide = () => {
-    setCurrentSlide(
-      (current) => (current - 1 + totalSlides) % totalSlides,
-    )
-  }
+    setCurrentSlide((current) => (current - 1 + totalSlides) % totalSlides);
+  };
 
   return (
     <main data-testid="app" className="app">
@@ -150,7 +147,7 @@ function App() {
         BOOKSPACE — пространство хороших историй
       </footer>
     </main>
-  )
+  );
 }
 
-export default App
+export default App;
