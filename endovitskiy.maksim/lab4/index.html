@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа 4 — каталог одежды</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1 class="page-title">Каталог одежды</h1>
+      <p class="page-subtitle">Товары, размеры и доступные цвета</p>
+    </header>
+
+    <main class="page">
+      <section class="panel" aria-labelledby="create-title">
+        <h2 class="panel-title" id="create-title">Новый товар</h2>
+        <form class="item-form" data-testid="entity-form" novalidate>
+          <label class="field">
+            <span class="field-label">ID</span>
+            <input
+              class="field-input"
+              type="number"
+              name="id"
+              min="1"
+              step="1"
+              required
+            />
+          </label>
+          <label class="field">
+            <span class="field-label">Название</span>
+            <input
+              class="field-input"
+              type="text"
+              name="name"
+              maxlength="60"
+              required
+            />
+          </label>
+          <label class="field">
+            <span class="field-label">Размер</span>
+            <select class="field-input" name="size" required>
+              <option value="S">S</option>
+              <option value="M" selected>M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </label>
+          <button class="button button-primary" type="submit">
+            Добавить товар
+          </button>
+        </form>
+        <p class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="stats-title">
+        <h2 class="panel-title" id="stats-title">Анализ коллекции</h2>
+        <div class="filters">
+          <label class="field">
+            <span class="field-label">Товары в цвете</span>
+            <input
+              class="field-input"
+              type="text"
+              id="filter-color"
+              placeholder="например, синий"
+            />
+          </label>
+          <label class="field">
+            <span class="field-label">Больше N цветов</span>
+            <input
+              class="field-input"
+              type="number"
+              id="filter-count"
+              min="0"
+              step="1"
+              value="1"
+            />
+          </label>
+        </div>
+        <dl class="stats"></dl>
+      </section>
+
+      <section class="catalog" aria-labelledby="list-title">
+        <h2 class="panel-title" id="list-title">
+          Товары <span class="catalog-count"></span>
+        </h2>
+        <div
+          class="card-list"
+          data-testid="entity-list"
+          aria-live="polite"
+        ></div>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
