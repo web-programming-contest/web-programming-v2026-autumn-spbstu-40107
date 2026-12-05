@@ -1,0 +1,15 @@
+# Reference implementation and source design/task materials
+example/
+*.pdf
+*.fig
+*.zip
+
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Local logs and OS files
+*.log
+.DS_Store
+Thumbs.db
