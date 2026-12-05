@@ -9,7 +9,7 @@
 Разметка страницы вынесена в `index.html`, стили подключены из файла `styles.css`. Нужные слова внутри абзаца выделены тегом `<span>` с классом `custom-underline`. CSS-решения:
 
 - Стандартное подчеркивание отключено с помощью `text-decoration: none`
-- Линия подчеркивания сформирована через `background-image: linear-gradient(currentColor, currentColor)`
+- Линия подчеркивания сформирована через `background-image: linear-gradient(currentcolor, currentcolor)`
 - Толщина линии задана через `background-size: 100% 1.5px` без повторения (`background-repeat: no-repeat`)
 - Позиция линии прижата к нижней границе строки с помощью `background-position: 0 100%` и небольшого отступа `padding-bottom: 1px`
 
