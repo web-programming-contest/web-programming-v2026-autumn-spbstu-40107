@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111c34" />
+    <title>Gadget Hub — магазин гаджетов</title>
+    <link rel="icon" href="/assets/mobile.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/main.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell bar">
+        <a class="brand" href="#home" aria-label="Gadget Hub, главная"
+          ><img src="/assets/mobile.svg" alt="" width="22" height="32" />Gadget
+          <span>Hub</span></a
+        >
+        <nav class="nav" aria-label="Магазин"></nav>
+      </div>
+    </header>
+    <main class="shell" id="main"><p role="status">Загрузка магазина…</p></main>
+    <footer>
+      <div class="shell footer-inner">
+        <a class="brand" href="#home"
+          ><img src="/assets/mobile.svg" alt="" width="22" height="32" />Gadget
+          <span>Hub</span></a
+        >
+        <div class="footer-group">
+          <a href="tel:+78125550112">+7&nbsp;(812)&nbsp;555&#8209;01&#8209;12</a
+          ><a href="tel:88005550112">8&nbsp;(800)&nbsp;555&#8209;01&#8209;12</a>
+        </div>
+        <div class="footer-group">
+          <a href="https://vk.com/">ВКонтакте ↗</a
+          ><a href="https://t.me/">Telegram ↗</a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title">
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <div class="dialog-body"></div>
+    </dialog>
+  </body>
+</html>
