@@ -1,0 +1,9 @@
+{
+  "name": "gadget-hub-frontend",
+  "version": "1.0.0",
+  "description": "Gadget Hub Frontend (SPbPU Web Development Project)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "module"
+}

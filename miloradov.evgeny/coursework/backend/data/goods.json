@@ -1,0 +1,514 @@
+[
+  {
+    "id": 101,
+    "name": "Внешний аккумулятор 10000mAh, белый",
+    "category": "Аккумуляторы",
+    "color": "Белый",
+    "price": 1990,
+    "rating": 4.8,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_1.png",
+    "description": "Запас энергии для телефона в дороге.",
+    "specs": {
+      "Ёмкость": "10 000 мА·ч",
+      "Цвет": "Белый"
+    }
+  },
+  {
+    "id": 102,
+    "name": "Внешний аккумулятор 10000mAh, черный",
+    "category": "Аккумуляторы",
+    "color": "Чёрный",
+    "price": 1990,
+    "rating": 4.7,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_2.png",
+    "description": "Запас энергии для телефона в дороге.",
+    "specs": {
+      "Ёмкость": "10 000 мА·ч",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 103,
+    "name": "Bluetooth гарнитура, черный",
+    "category": "Гарнитуры",
+    "color": "Чёрный",
+    "price": 3490,
+    "rating": 4.9,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_3.png",
+    "description": "Наушники с микрофоном для музыки и звонков.",
+    "specs": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 104,
+    "name": "Bluetooth гарнитура, серый",
+    "category": "Гарнитуры",
+    "color": "Серый",
+    "price": 3490,
+    "rating": 4.6,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_4.png",
+    "description": "Наушники с микрофоном для музыки и звонков.",
+    "specs": {
+      "Подключение": "Bluetooth",
+      "Цвет": "Серый"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Беспроводная акустика",
+    "category": "Акустика",
+    "color": "Чёрный",
+    "price": 2990,
+    "rating": 5.0,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_5.png",
+    "description": "Компактная беспроводная колонка для музыки дома и в поездках.",
+    "specs": {
+      "Подключение": "Беспроводное",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Смартфон 256 ГБ фиолетовый",
+    "category": "Смартфоны",
+    "color": "Фиолетовый",
+    "price": 43999,
+    "rating": 4.8,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_6.png",
+    "description": "Смартфон с большим запасом памяти для фотографий и приложений.",
+    "specs": {
+      "Встроенная память": "256 ГБ",
+      "Цвет": "Фиолетовый"
+    }
+  },
+  {
+    "id": 107,
+    "name": "Смартфон 256 ГБ черный",
+    "category": "Смартфоны",
+    "color": "Чёрный",
+    "price": 43999,
+    "rating": 4.7,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_7.png",
+    "description": "Смартфон с большим запасом памяти для фотографий и приложений.",
+    "specs": {
+      "Встроенная память": "256 ГБ",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 108,
+    "name": "Смартфон 256 ГБ белый",
+    "category": "Смартфоны",
+    "color": "Белый",
+    "price": 43999,
+    "rating": 4.9,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_8.png",
+    "description": "Смартфон с большим запасом памяти для фотографий и приложений.",
+    "specs": {
+      "Встроенная память": "256 ГБ",
+      "Цвет": "Белый"
+    }
+  },
+  {
+    "id": 109,
+    "name": "Часы с GPS трекером черные",
+    "category": "Умные часы",
+    "color": "Чёрный",
+    "price": 2000,
+    "rating": 4.6,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_9.png",
+    "description": "Часы с GPS-трекером и цветным экраном.",
+    "specs": {
+      "Навигация": "GPS",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 110,
+    "name": "Часы с GPS трекером синие",
+    "category": "Умные часы",
+    "color": "Синий",
+    "price": 2000,
+    "rating": 5.0,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_10.png",
+    "description": "Часы с GPS-трекером и цветным экраном.",
+    "specs": {
+      "Навигация": "GPS",
+      "Цвет": "Синий"
+    }
+  },
+  {
+    "id": 111,
+    "name": "Фитнес-браслет ASK-B19 зеленый",
+    "category": "Фитнес-браслеты",
+    "color": "Зелёный",
+    "price": 2299,
+    "rating": 4.8,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_11.png",
+    "description": "Лёгкий браслет для повседневной активности.",
+    "specs": {
+      "Модель": "ASK-B19",
+      "Цвет": "Зелёный"
+    }
+  },
+  {
+    "id": 112,
+    "name": "Фитнес-браслет ASK-B19 черный",
+    "category": "Фитнес-браслеты",
+    "color": "Чёрный",
+    "price": 2299,
+    "rating": 4.7,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_12.png",
+    "description": "Лёгкий браслет для повседневной активности.",
+    "specs": {
+      "Модель": "ASK-B19",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 113,
+    "name": "Наушники белые",
+    "category": "Наушники",
+    "color": "Белый",
+    "price": 3499,
+    "rating": 4.9,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_13.png",
+    "description": "Компактные наушники в футляре, который удобно брать с собой.",
+    "specs": {
+      "Формат": "Вкладыши с футляром",
+      "Цвет": "Белый"
+    }
+  },
+  {
+    "id": 114,
+    "name": "Наушники синие",
+    "category": "Наушники",
+    "color": "Синий",
+    "price": 3499,
+    "rating": 4.6,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_14.png",
+    "description": "Компактные наушники в футляре, который удобно брать с собой.",
+    "specs": {
+      "Формат": "Вкладыши с футляром",
+      "Цвет": "Синий"
+    }
+  },
+  {
+    "id": 115,
+    "name": "Наушники черные",
+    "category": "Наушники",
+    "color": "Чёрный",
+    "price": 3499,
+    "rating": 5.0,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_15.png",
+    "description": "Компактные наушники в футляре, который удобно брать с собой.",
+    "specs": {
+      "Формат": "Вкладыши с футляром",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 116,
+    "name": "Видеокамера для блогера",
+    "category": "Камеры",
+    "color": "Серый",
+    "price": 24990,
+    "rating": 4.8,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_16.png",
+    "description": "Компактная видеокамера для съёмки в движении.",
+    "specs": {
+      "Назначение": "Видеосъёмка",
+      "Цвет": "Серый"
+    }
+  },
+  {
+    "id": 117,
+    "name": "Микрофон с разъемом Type-C",
+    "category": "Микрофоны",
+    "color": "Чёрный",
+    "price": 1990,
+    "rating": 4.7,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_17.png",
+    "description": "Внешний микрофон для записи голоса на совместимом устройстве.",
+    "specs": {
+      "Разъём": "Type-C",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 118,
+    "name": "Чехол-подвеска силиконовый с карабином, красный",
+    "category": "Чехлы",
+    "color": "Красный",
+    "price": 590,
+    "rating": 4.9,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_18.png",
+    "description": "Фигурный силиконовый чехол с карабином для крепления к рюкзаку или ключам.",
+    "specs": {
+      "Материал": "Силикон",
+      "Цвет": "Красный"
+    }
+  },
+  {
+    "id": 119,
+    "name": "Чехол-подвеска силиконовый с карабином, белый",
+    "category": "Чехлы",
+    "color": "Белый",
+    "price": 590,
+    "rating": 4.6,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_19.png",
+    "description": "Фигурный силиконовый чехол с карабином для крепления к рюкзаку или ключам.",
+    "specs": {
+      "Материал": "Силикон",
+      "Цвет": "Белый"
+    }
+  },
+  {
+    "id": 120,
+    "name": "Чехол-подвеска силиконовый с карабином, серый",
+    "category": "Чехлы",
+    "color": "Серый",
+    "price": 590,
+    "rating": 5.0,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_20.png",
+    "description": "Фигурный силиконовый чехол с карабином для крепления к рюкзаку или ключам.",
+    "specs": {
+      "Материал": "Силикон",
+      "Цвет": "Серый"
+    }
+  },
+  {
+    "id": 121,
+    "name": "Чехол-подвеска силиконовый с карабином, желтый",
+    "category": "Чехлы",
+    "color": "Жёлтый",
+    "price": 590,
+    "rating": 4.8,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_21.png",
+    "description": "Фигурный силиконовый чехол с карабином для крепления к рюкзаку или ключам.",
+    "specs": {
+      "Материал": "Силикон",
+      "Цвет": "Жёлтый"
+    }
+  },
+  {
+    "id": 122,
+    "name": "Беспроводная акустика, серый",
+    "category": "Акустика",
+    "color": "Серый",
+    "price": 2490,
+    "rating": 4.7,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_22.png",
+    "description": "Фигурная беспроводная колонка для рабочего стола.",
+    "specs": {
+      "Подключение": "Беспроводное",
+      "Цвет": "Серый"
+    }
+  },
+  {
+    "id": 123,
+    "name": "Беспроводная акустика, голубой",
+    "category": "Акустика",
+    "color": "Голубой",
+    "price": 2490,
+    "rating": 4.9,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_23.png",
+    "description": "Фигурная беспроводная колонка для рабочего стола.",
+    "specs": {
+      "Подключение": "Беспроводное",
+      "Цвет": "Голубой"
+    }
+  },
+  {
+    "id": 124,
+    "name": "Беспроводная акустика, бежевый",
+    "category": "Акустика",
+    "color": "Бежевый",
+    "price": 2490,
+    "rating": 4.6,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_24.png",
+    "description": "Фигурная беспроводная колонка для рабочего стола.",
+    "specs": {
+      "Подключение": "Беспроводное",
+      "Цвет": "Бежевый"
+    }
+  },
+  {
+    "id": 125,
+    "name": "Умная лампа",
+    "category": "Освещение",
+    "color": "Белый",
+    "price": 1590,
+    "rating": 5.0,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_25.png",
+    "description": "Умная лампа для цветного освещения комнаты.",
+    "specs": {
+      "Тип": "Умная лампа",
+      "Цвет": "Белый"
+    }
+  },
+  {
+    "id": 126,
+    "name": "Аппаратный ключ аутентификации NFC",
+    "category": "Безопасность",
+    "color": "Чёрный",
+    "price": 10590,
+    "rating": 4.8,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_26.png",
+    "description": "Физический ключ для подтверждения входа в совместимые сервисы.",
+    "specs": {
+      "Интерфейс": "NFC",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 127,
+    "name": "Аппаратный криптокошелек",
+    "category": "Безопасность",
+    "color": "Чёрный",
+    "price": 8990,
+    "rating": 4.7,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_27.png",
+    "description": "Аппаратный кошелёк для хранения ключей.",
+    "specs": {
+      "Формат": "Аппаратный кошелёк",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 128,
+    "name": "Очки виртуальной реальности, смартфоны до 6,5″",
+    "category": "Виртуальная реальность",
+    "color": "Чёрный",
+    "price": 1690,
+    "rating": 4.9,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_28.png",
+    "description": "VR-очки для совместимого смартфона.",
+    "specs": {
+      "Диагональ смартфона": "До 6,5″",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 129,
+    "name": "Шлем виртуальной реальности 128GB",
+    "category": "Виртуальная реальность",
+    "color": "Белый",
+    "price": 49990,
+    "rating": 4.6,
+    "isHit": true,
+    "isNew": false,
+    "image": "/assets/images/goods/image_29.png",
+    "description": "Шлем виртуальной реальности со встроенной памятью.",
+    "specs": {
+      "Встроенная память": "128 ГБ",
+      "Цвет": "Белый"
+    }
+  },
+  {
+    "id": 130,
+    "name": "Умный чемодан-скутер серый",
+    "category": "Электротранспорт",
+    "color": "Серый",
+    "price": 69990,
+    "rating": 5.0,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_30.png",
+    "description": "Чемодан со встроенным скутером и рулём.",
+    "specs": {
+      "Формат": "Чемодан-скутер",
+      "Цвет": "Серый"
+    }
+  },
+  {
+    "id": 131,
+    "name": "Умный чемодан-скутер черный",
+    "category": "Электротранспорт",
+    "color": "Чёрный",
+    "price": 69990,
+    "rating": 4.8,
+    "isHit": false,
+    "isNew": false,
+    "image": "/assets/images/goods/image_31.png",
+    "description": "Чемодан со встроенным скутером и рулём.",
+    "specs": {
+      "Формат": "Чемодан-скутер",
+      "Цвет": "Чёрный"
+    }
+  },
+  {
+    "id": 132,
+    "name": "Дыхательный тренажер",
+    "category": "Тренажёры",
+    "color": "Розовый",
+    "price": 4990,
+    "rating": 4.7,
+    "isHit": false,
+    "isNew": true,
+    "image": "/assets/images/goods/image_32.png",
+    "description": "Компактный тренажёр для дыхательных упражнений.",
+    "specs": {
+      "Назначение": "Тренировка дыхания",
+      "Цвет": "Розовый"
+    }
+  }
+]

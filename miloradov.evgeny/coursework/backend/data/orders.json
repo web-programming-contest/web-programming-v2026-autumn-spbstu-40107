@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "orderNumber": 1,
+    "username": "student",
+    "createdAt": "12.12.2026, 13:11",
+    "email": "ррпр",
+    "phone": "пр",
+    "deliveryType": "pickup",
+    "address": "",
+    "paymentMethod": "По карте",
+    "needPackaging": true,
+    "items": [
+      {
+        "id": 130,
+        "name": "Умный чемодан-скутер серый",
+        "price": 69990,
+        "quantity": 1
+      }
+    ],
+    "totalCount": 1,
+    "totalPrice": 69990
+  }
+]
