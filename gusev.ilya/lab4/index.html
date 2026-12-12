@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Управление курсами</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Управление курсами</h1>
+
+    <h2>Создание курса</h2>
+
+    <form id="courseForm" data-testid="entity-form">
+      <input
+        type="number"
+        id="courseId"
+        name="courseId"
+        aria-label="ID курса"
+        placeholder="ID курса"
+        required
+      />
+      <input
+        type="text"
+        id="courseTitle"
+        name="title"
+        aria-label="Название курса"
+        placeholder="Название курса"
+        required
+      />
+      <button type="submit">Добавить курс</button>
+    </form>
+
+    <h2>Добавление студента</h2>
+
+    <form id="studentForm">
+      <select id="courseSelect" aria-label="Курс" required></select>
+      <input
+        type="number"
+        id="studentId"
+        aria-label="ID студента"
+        placeholder="ID студента"
+        required
+      />
+      <input
+        type="text"
+        id="studentName"
+        aria-label="Имя студента"
+        placeholder="Имя студента"
+        required
+      />
+      <button type="submit">Добавить студента</button>
+    </form>
+
+    <hr />
+
+    <h2>Поиск и группировка</h2>
+
+    <div class="controls">
+      <button type="button" data-view="all">Все курсы</button>
+
+      <button type="button" data-view="grouped">
+        Группировать по количеству
+      </button>
+
+      <button type="button" data-view="unique">Уникальные студенты</button>
+
+      <button type="button" data-view="students">Студенты по курсам</button>
+
+      <button type="button" data-view="max">Самые популярные курсы</button>
+    </div>
+
+    <form id="searchForm">
+      <input
+        type="number"
+        id="searchId"
+        aria-label="ID студента"
+        placeholder="ID студента"
+        required
+      />
+      <button type="submit">Найти курсы студента</button>
+    </form>
+
+    <hr />
+
+    <h2 id="listTitle">Список курсов</h2>
+
+    <div id="courses" data-testid="entity-list"></div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
