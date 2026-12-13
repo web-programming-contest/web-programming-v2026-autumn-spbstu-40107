@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Задача 4 — Пользователи и друзья</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Пользователи и друзья</h1>
+      <div class="layout">
+        <div>
+          <section class="panel" aria-labelledby="add-user-title">
+            <h2 id="add-user-title">Новый пользователь</h2>
+            <form id="add-user" data-testid="entity-form" class="add-user">
+              <label
+                >ID
+                <input id="user-id" name="id" type="number" step="1" required />
+              </label>
+              <label
+                >Имя
+                <input id="user-name" name="name" type="text" required />
+              </label>
+              <button type="submit">Добавить пользователя</button>
+            </form>
+            <p id="message" class="message" role="status"></p>
+          </section>
+
+          <section class="user-list" aria-labelledby="users-title">
+            <h2 id="users-title">Пользователи</h2>
+            <div id="users" data-testid="entity-list" class="user-grid"></div>
+          </section>
+        </div>
+
+        <section class="panel reports" aria-labelledby="reports-title">
+          <h2 id="reports-title">Сводка по друзьям</h2>
+          <h3>Группы по количеству друзей</h3>
+          <dl id="groups"></dl>
+
+          <h3>Уникальные ID друзей</h3>
+          <p id="unique-friends"></p>
+
+          <h3>Пользователи с общим другом</h3>
+          <label
+            >ID общего друга
+            <input id="friend-id" type="number" step="1" value="3" />
+          </label>
+          <p id="common-friend" aria-live="polite"></p>
+
+          <h3>Пользователи с числом друзей выше порога</h3>
+          <label
+            >Порог
+            <input id="threshold" type="number" step="1" value="1" />
+          </label>
+          <p id="above-threshold" aria-live="polite"></p>
+
+          <h3>Пользователи без друзей</h3>
+          <p id="no-friends"></p>
+        </section>
+      </div>
+    </main>
+
+    <template id="user-card">
+      <article class="panel card" data-testid="entity-card">
+        <h3>Пользователь</h3>
+        <p class="user-id"></p>
+        <p class="friend-list"></p>
+        <form class="add-friend friend-form">
+          <label
+            >Кого добавить
+            <select name="friend" required></select>
+          </label>
+          <button type="submit">Добавить друга</button>
+        </form>
+        <form class="remove-friend friend-form">
+          <label
+            >Кого удалить
+            <select name="friend" required></select>
+          </label>
+          <button type="submit">Удалить друга</button>
+        </form>
+        <button class="remove-user" data-testid="delete-entity" type="button">
+          Удалить пользователя
+        </button>
+      </article>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(1.25rem, 5vw, 3rem) 1rem;
+  background: #edf2f8;
+  color: #162238;
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+}
+
+main {
+  max-width: 76rem;
+  margin-inline: auto;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.8rem);
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 21rem);
+  align-items: start;
+  gap: 1rem;
+}
+
+.panel {
+  min-width: 0;
+  padding: 1.15rem;
+  border: 1px solid #d5dfeb;
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+.add-user {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.65rem;
+}
+
+label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+input,
+select,
+button {
+  color: inherit;
+  font: inherit;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  min-height: 2.5rem;
+  margin-top: 0.3rem;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid #9caec6;
+  border-radius: 0.45rem;
+  background-color: #fff;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+select {
+  padding-right: 1.65rem;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #465773 50%),
+    linear-gradient(135deg, #465773 50%, transparent 50%);
+  background-position:
+    right 0.85rem center,
+    right 0.55rem center;
+  background-repeat: no-repeat;
+  background-size: 0.3rem 0.3rem;
+}
+
+button {
+  min-height: 2.5rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.45rem;
+  background: #204c93;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:disabled,
+select:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid #3066bd;
+  outline-offset: 2px;
+}
+
+.message {
+  margin: 0.7rem 0 0;
+  color: #176442;
+}
+
+.message:empty {
+  margin: 0;
+}
+
+.message[data-error] {
+  color: #983242;
+}
+
+.user-list {
+  margin-top: 1.5rem;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0.75rem;
+}
+
+.user-id {
+  margin: 0.15rem 0 0;
+  color: #465773;
+}
+
+.friend-list {
+  margin: 0.5rem 0 1rem;
+  overflow-wrap: anywhere;
+}
+
+.friend-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.remove-friend button,
+.remove-user {
+  border-color: #d5b4bc;
+  background: #fff;
+  color: #983242;
+}
+
+.remove-user {
+  margin-top: 0.45rem;
+}
+
+button:hover:not(:disabled) {
+  filter: brightness(0.88);
+}
+
+.reports h3:not(:first-of-type) {
+  margin-top: 1.15rem;
+}
+
+.reports p,
+.reports dl,
+.reports label {
+  margin: 0.35rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.reports dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.2rem 0.8rem;
+}
+
+.reports dd {
+  margin: 0;
+}
+
+@media (width <= 54rem) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 32rem) {
+  .add-user {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
