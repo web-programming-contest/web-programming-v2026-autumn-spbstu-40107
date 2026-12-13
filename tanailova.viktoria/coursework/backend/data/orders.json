@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "createdAt": "2026-11-26T20:18:59.435Z",
+    "items": [
+      {
+        "productId": 25,
+        "name": "Умная лампа",
+        "image": "/assets/images/image_25.png",
+        "price": 1790,
+        "quantity": 2
+      },
+      {
+        "productId": 29,
+        "name": "Шлем виртуальной реальности 128GB",
+        "image": "/assets/images/image_29.png",
+        "price": 49990,
+        "quantity": 1
+      }
+    ],
+    "totalQuantity": 3,
+    "totalPrice": 53570,
+    "phone": "+7 921 657 89 77",
+    "email": "somov2426@gmail.com",
+    "deliveryMethod": "delivery",
+    "address": "Кирочная ул., 45",
+    "paymentMethod": "card",
+    "needsPackaging": true
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "createdAt": "2026-12-03T21:48:01.490Z",
+    "items": [
+      {
+        "productId": 35,
+        "name": "Часы с GPS-трекером Geozon Active Pink",
+        "image": "/assets/images/image_35.png",
+        "price": 2000,
+        "quantity": 1
+      },
+      {
+        "productId": 36,
+        "name": "Смарт-часы Samsung Galaxy Watch4 40mm Black",
+        "image": "/assets/images/image_36.png",
+        "price": 15199,
+        "quantity": 1
+      }
+    ],
+    "totalQuantity": 2,
+    "totalPrice": 17199,
+    "phone": "+7 921 657 89 77",
+    "email": "somov2426@gmail.com",
+    "deliveryMethod": "delivery",
+    "address": "Кирочная ул., 45",
+    "paymentMethod": "cash",
+    "needsPackaging": false
+  },
+  {
+    "id": 3,
+    "userId": 1,
+    "createdAt": "2026-12-04T15:31:05.342Z",
+    "items": [
+      {
+        "productId": 33,
+        "name": "Смартфон Apple iPhone 15 256 ГБ розовый",
+        "image": "/assets/images/image_33.png",
+        "price": 102099,
+        "quantity": 2
+      },
+      {
+        "productId": 34,
+        "name": "Умный робот-друг Red solution Reddy Air",
+        "image": "/assets/images/image_34.png",
+        "price": 27990,
+        "quantity": 1
+      }
+    ],
+    "totalQuantity": 3,
+    "totalPrice": 232188,
+    "phone": "89211112233",
+    "email": "vikatanailova@gmail.com",
+    "deliveryMethod": "pickup",
+    "address": "",
+    "paymentMethod": "card",
+    "needsPackaging": false
+  }
+]
