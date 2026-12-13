@@ -1,0 +1,64 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #000;
+  background-color: #fff;
+}
+
+.page {
+  max-width: 720px;
+}
+
+.todo-title {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.todo-subtitle {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 10px;
+}
+
+.task-item::before {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.task-done::before {
+  content: '\2611\FE0F';
+}
+
+.task-cancelled {
+  text-decoration: line-through;
+}
+
+.task-cancelled::before {
+  content: '\274C';
+}
+
+.task-in-progress::before {
+  content: '\1F570\FE0F';
+}
