@@ -1,0 +1,594 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  min-width: 1220px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.container {
+  width: var(--container-width);
+  margin: 0 auto;
+}
+
+/* Типографика из UI Kit */
+.h32 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.h24 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.h20 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.h16 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.p16 {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.p14 {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.p12 {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* Кнопки (Button blue / Button pink / Menu) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s,
+    color 0.15s;
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(22 82 240 / 0.3);
+}
+
+.btn:disabled {
+  background-color: var(--color-surface);
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+}
+
+.btn-blue {
+  background-color: var(--color-blue);
+  color: #fff;
+}
+
+.card-actions .btn-blue {
+  width: 100%;
+}
+
+.btn-blue:hover:not(:disabled) {
+  background-color: var(--color-blue-hover);
+}
+
+.btn-blue:active:not(:disabled) {
+  background-color: var(--color-blue-active);
+}
+
+.btn-pink {
+  background-color: var(--color-pink);
+  color: #fff;
+}
+
+.btn-pink:hover:not(:disabled) {
+  background-color: var(--color-pink-hover);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--color-text-muted);
+}
+
+.btn-ghost:hover {
+  color: var(--color-pink);
+}
+
+/* Поля ввода (Text field :default, :hover, :active, :focus, :error) */
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.field-label.active-label {
+  color: var(--color-blue);
+}
+
+.field-label .req-star {
+  color: var(--color-pink);
+  margin-left: 2px;
+}
+
+.input-control {
+  height: 42px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  background-color: var(--color-surface);
+  font-size: 14px;
+  color: var(--color-text);
+  outline: none;
+  transition:
+    border-color 0.15s,
+    background-color 0.15s;
+}
+
+.input-control::placeholder {
+  color: var(--color-text-muted);
+}
+
+.input-control:focus {
+  background-color: #fff;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgb(22 82 240 / 0.14);
+}
+
+.input-control:hover:not(:disabled) {
+  border-color: #b8c2d8;
+}
+
+.input-control.input-error {
+  border-color: var(--color-error);
+  background-color: #fff7fb;
+}
+
+.error-text {
+  font-size: 12px;
+  color: var(--color-error);
+}
+
+/* Кастомные чекбоксы и радиокнопки из UI Kit */
+.check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+}
+
+.check-label input[type='checkbox'],
+.check-label input[type='radio'] {
+  accent-color: var(--color-blue);
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+/* Шапка (Header) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: #fff;
+  border-bottom: 1px solid #eef1f6;
+  height: 72px;
+  display: flex;
+  align-items: center;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-blue);
+}
+
+.brand-logo-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--color-blue);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  transition:
+    color 0.15s,
+    background-color 0.15s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  color: var(--color-blue);
+  background-color: var(--color-blue-light);
+}
+
+.nav-item.active {
+  color: var(--color-blue);
+  background-color: var(--color-blue-light);
+  font-weight: 600;
+}
+
+.cart-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-blue);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Подвал (Footer) */
+.site-footer {
+  background-color: var(--color-footer-bg);
+  color: #fff;
+  padding: 40px 0;
+  margin-top: 64px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.footer-logo-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--color-footer-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.footer-phone {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.socials-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.social-pill {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.16);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.social-pill:hover {
+  background: var(--color-blue);
+}
+
+/* Карточка товара (Product Card) */
+.product-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #eef1f6;
+  transition:
+    box-shadow 0.2s,
+    transform 0.15s;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.product-card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.product-card:hover .product-img-box {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.product-img-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.badges-stack {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.badge-pill {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.badge-new {
+  background-color: var(--color-green-badge);
+}
+
+.badge-hit {
+  background-color: var(--color-pink);
+}
+
+.product-price {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.product-title {
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.35;
+  height: 38px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  overflow-wrap: break-word;
+  margin-bottom: 8px;
+  transition: color 0.15s;
+}
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.star-icon {
+  color: var(--color-star);
+  font-size: 16px;
+}
+
+.card-actions {
+  margin-top: auto;
+}
+
+/* Контрол количества в карточке (+ / - и розовый бейдж "1 шт.") */
+.qty-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.qty-pill-pink {
+  flex: 1;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-pink);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stepper-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background-color: var(--color-surface);
+  color: var(--color-blue);
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stepper-btn:hover {
+  background-color: var(--color-blue-light);
+}
+
+.stepper-val {
+  min-width: 20px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Модальные окна (Pop-up) */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgb(17 34 102 / 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 24px;
+}
+
+.modal-window {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+  position: relative;
+  max-width: 780px;
+  width: 100%;
+  padding: 32px;
+}
+
+.modal-window.modal-sm {
+  max-width: 440px;
+  text-align: center;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
