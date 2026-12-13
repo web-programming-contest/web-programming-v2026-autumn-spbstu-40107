@@ -1,0 +1,17 @@
+.container {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #1f2937;
+}
+
+.custom-underline {
+  text-decoration: none;
+  background-image: linear-gradient(currentcolor, currentcolor);
+  background-repeat: no-repeat;
+  background-size: 100% 1.5px;
+  background-position: 0 100%;
+  padding-bottom: 1px;
+}
