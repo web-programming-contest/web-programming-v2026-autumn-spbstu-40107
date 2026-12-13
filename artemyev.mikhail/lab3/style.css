@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(1rem, 8vw, 5rem) 1rem;
+  background: #edf2f8;
+  color: #162238;
+  font:
+    1rem/1.55 system-ui,
+    sans-serif;
+}
+
+main {
+  max-width: 38rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 6vw, 2.75rem);
+  border: 1px solid #d5dfeb;
+  border-radius: 1.25rem;
+  background: #fff;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 650;
+}
+
+button {
+  margin-top: 0.85rem;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #204c93;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #15386f;
+}
+
+output {
+  display: block;
+  min-height: 3rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.55rem;
+  background: #edf2f8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #9caec6;
+  border-radius: 0.55rem;
+  color: inherit;
+  font: inherit;
+}
+
+input[type='number'] {
+  max-width: 10rem;
+}
+
+.hint {
+  margin: 0.4rem 0 1rem;
+  color: #465773;
+  font-size: 0.875rem;
+}
+
+output[data-error] {
+  background: #fce6e8;
+  color: #87313d;
+}
