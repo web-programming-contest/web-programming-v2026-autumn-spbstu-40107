@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Дневник путешествий</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Дневник путешествий</h1>
+      <section>
+        <h2>Новое путешествие</h2>
+        <form data-testid="entity-form">
+          <label
+            >Номер (ID)<input name="id" type="number" step="1" required
+          /></label>
+          <label
+            >Имя путешественника<input type="text" name="travelerName" required
+          /></label>
+          <button type="submit">Добавить путешествие</button>
+        </form>
+      </section>
+      <p class="status" role="status"></p>
+      <section>
+        <h2>Мои путешествия</h2>
+        <div class="cards" data-testid="entity-list"></div>
+      </section>
+    </main>
+    <template>
+      <article data-testid="entity-card">
+        <p class="trip-number"></p>
+        <h3>Путешественник</h3>
+        <p class="total"></p>
+        <ul></ul>
+        <form>
+          <label
+            >Новая страна<input type="text" name="country" required
+          /></label>
+          <button type="submit">Добавить страну</button>
+        </form>
+        <button type="button" class="delete" data-testid="delete-entity">
+          Удалить путешествие
+        </button>
+      </article>
+    </template>
+  </body>
+</html>
